@@ -4,7 +4,7 @@
 
 ![Killed runs that did an action twice, by version](post/figures/three-seconds.png)
 
-[Demo video](https://youtu.be/lApxKzgprpk) · [Replay 39 recorded kills](https://ridwannurudeen.github.io/pull-the-plug/) · [SDK bug filed with Sentry](https://github.com/getsentry/sentry-python/issues/8629)
+[Write-up](https://dev.to/ridwannurudeen/i-killed-my-ai-agent-and-revived-it-from-its-sentry-trace-one-step-was-missing-and-a-28-lamp-now-1h64) · [Demo video](https://youtu.be/lApxKzgprpk) · [Replay 39 recorded kills](https://ridwannurudeen.github.io/pull-the-plug/) · [SDK bug filed with Sentry](https://github.com/getsentry/sentry-python/issues/8629)
 
 Check the numbers in a few seconds, no account: `python results/evidence-1224/check.py` and `python results/evidence-1224/stock-integrations/check.py`.
 
