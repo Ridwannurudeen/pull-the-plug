@@ -43,6 +43,8 @@ I used 40 random kill times on five versions of the agent: ordinary tracing, sen
 
 [VIDEO LINK]
 
+**[Replay the 39 recorded kills in your browser](https://ridwannurudeen.github.io/pull-the-plug/)**, no install or login.
+
 Or pull the plug yourself, in a Python 3.12 virtual environment, with no account (scripted model, local stand-in for Sentry):
 
 ```bash
@@ -147,7 +149,7 @@ I tried it in the three frameworks, seven runs each, with real Sentry and the re
 ### Speed and cost: the fix adds a median of 0.26 seconds per action
 
 ![Sentry's AI agents view: model calls, duration, tokens and cost](https://raw.githubusercontent.com/Ridwannurudeen/pull-the-plug/main/post/shots/shot-09.png)
-*Sentry's view of all 4,558 model calls from the 200 runs, revivals included: 0 errors, 2.80 s average, 4.76 s at the 95th percentile, 7.44 million tokens, $0.172 by Sentry's prices.*
+*Sentry's view of 4,558 model calls: 4,544 from the 200 runs, revivals included, and 14 from trial runs just before. 0 errors, 2.80 s average, 4.76 s at the 95th percentile, 7.44 million tokens, $0.172 by Sentry's prices.*
 
 The table's first row is narrower than the picture: only the 1,589 calls Sentry held from before a kill, which `check.py` recounts from the public files. Those cost $0.05 by Sentry's prices, $0.31 by the gateway's.
 
@@ -174,7 +176,7 @@ With the fix, Milo's trace ends by naming the one action in doubt. The shop's re
 - Without keys, or a way to ask the service, the trace only tells you where to look.
 - When I scripted the mistakes real runs had made, the decorator left no wrong database, but after the worst, a wrong file name, it stopped for a person in up to 13 of 14 kills.
 - The decorator can still repeat an action if the shop forgets its keys, if it has none and a request lands late, or if a retry or the replacement makes a different call (by default, rewording counts). It can skip one if two jobs share an ID. The README lists more.
-- The 260 runs came before the third try. In their two versions with the fix, and in the demo above, the key is still the span's ID, so a request that lands late could act twice. The decorator and my agent's new version refuse it in local tests. In the 60 real kills they passed, no request landed late, so that refusal has never run against a real kill.
+- The 260 runs came before the third try. In their two versions with the fix, in the replay and in the demo above, the key is still the span's ID, so a request that lands late could act twice. The decorator and my agent's new version refuse it in local tests. In the 60 real kills they passed, no request landed late, so that refusal has never run against a real kill.
 
 [Letheia](https://dev.to/aoyamari/my-agent-said-it-sent-nothing-the-mailbox-said-five-524e), another entry, covers pressing Stop: there the trace shows emails the agent denies sending; here it misses actions the agent took. [Dagger restored agents from traces](https://github.com/dagger/dagger/pull/14298) before I did.
 
