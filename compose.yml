@@ -1,0 +1,35 @@
+# The agent as a container that keeps nothing. Everything here is local: `sentry` is the
+# stand-in of plug/sink.py, and the model is scripted.
+#
+#   docker compose up -d --build shop sentry
+#   docker compose run -d --name first agent --run-id release-7
+#   sleep 15   # let it do a few actions; the whole job takes about half a minute
+#   docker kill first
+#   docker compose run --rm agent --run-id release-7
+#
+# Then open http://127.0.0.1:8770/run/release-7 and http://127.0.0.1:9000/issues
+# For another try: docker rm -f first, then docker compose down
+services:
+  shop:
+    build: .
+    command: ["plug.shop", "--host", "0.0.0.0"]
+    ports: ["127.0.0.1:8770:8770"]
+    environment:
+      PLUG_SHOP_TOKEN: local-only
+  sentry:
+    build: .
+    command: ["plug.sink", "--host", "0.0.0.0"]
+    ports: ["127.0.0.1:9000:9000"]
+  agent:
+    build: .
+    profiles: [agent]
+    entrypoint: ["python", "-u", "-m", "plug.worker"]
+    read_only: true
+    environment:
+      SENTRY_DSN: http://public@sentry:9000/1
+      SENTRY_URL: http://sentry:9000
+      SENTRY_ORG: local
+      SENTRY_AUTH_TOKEN: local-only
+      PLUG_SHOP: http://shop:8770
+      PLUG_SHOP_TOKEN: local-only
+      MODEL: scripted

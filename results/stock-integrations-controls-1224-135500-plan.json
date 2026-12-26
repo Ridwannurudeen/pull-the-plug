@@ -1,0 +1,34 @@
+{
+ "written_at": 1798116900.931238,
+ "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "python": "3.12.3",
+ "sentry_sdk": "3.1.0",
+ "model": "scripted",
+ "chat_seconds": "lognormal, median 2.31, sigma 0.413",
+ "shop_reply_seconds": [
+  0.5,
+  3.0
+ ],
+ "parallel": 8,
+ "grace_seconds": 10,
+ "jobs": [
+  [
+   "stock-1224-135500-openai_agents-none-0",
+   "openai_agents",
+   "none",
+   null
+  ],
+  [
+   "stock-1224-135500-pydantic_ai-none-0",
+   "pydantic_ai",
+   "none",
+   null
+  ],
+  [
+   "stock-1224-135500-langgraph-none-0",
+   "langgraph",
+   "none",
+   null
+  ]
+ ]
+}

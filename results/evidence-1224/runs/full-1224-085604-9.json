@@ -1,0 +1,16 @@
+{
+ "trial": {"run": "full-1224-085604-9", "arm": "full", "killed_after": null, "last_point_before_kill": "intent", "actions_at_kill": 0, "revive_exit": null, "revive_seconds": null, "spans_held": null, "tokens_before": 2378, "tokens_after": 0, "allowance": 0.0006529, "agent_failed": true, "flush_seconds": [1.011, 5.002], "repeated": 0, "missing": 14, "database_correct": false, "paused": false},
+ "spans_read_at_revival": null,
+ "events": [
+  {"at": 1798100344.0033271, "point": "chat", "n": 1, "tokens": 584, "allowance": 0.0001534},
+  {"at": 1798100345.0157778, "point": "flushed", "n": 1, "seconds": 1.011},
+  {"at": 1798100348.5392005, "point": "chat", "n": 2, "tokens": 864, "allowance": 0.00029565},
+  {"at": 1798100355.0192914, "point": "flushed", "n": 2, "seconds": 5.002},
+  {"at": 1798100359.7921493, "point": "chat", "n": 3, "tokens": 930, "allowance": 0.00020385},
+  {"at": 1798100359.7928143, "point": "intent", "n": 1}
+ ],
+ "polls": [],
+ "final_report": null,
+ "shop_actions": [],
+ "shop_database": {"price": 24, "stock": 10, "points": 100, "credit": 0}
+}

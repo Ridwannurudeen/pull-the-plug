@@ -1,0 +1,7 @@
+{
+  "run_id": "release-1224",
+  "what": "python -m plug.worker against real Sentry, scripted model, local shop; killed with SIGKILL after its first recorded actions; nothing took over",
+  "monitor": {"slug": "agent-runs", "max_runtime_minutes": 3, "schedule": "1 year", "failure_issue_threshold": 1},
+  "check_in": {"status": "timeout", "opened_utc": "2026-12-24T12:36:03Z"},
+  "issue": {"short_id": "PULL-THE-PLUG-8", "title": "Cron failure: agent-runs", "first_seen_utc": "2026-12-24T12:39:00Z"}
+}

@@ -1,0 +1,23 @@
+pydantic_ai after=2 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=2 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=2 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=4 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=4 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=4 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=6 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=6 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=6 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=8 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=8 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=8 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=10 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=10 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=12 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=10 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=12 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=13 died=137 revived=1 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 1 
+langgraph after=12 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=13 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=13 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+
+openai_agents after=13, restarted a second time: exit 0, repeated 0, missing 0, database correct

@@ -1,0 +1,177 @@
+{
+ "written_at": 1798116900.931238,
+ "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "python": "3.12.3",
+ "sentry_sdk": "3.1.0",
+ "model": "scripted",
+ "chat_seconds": "lognormal, median 2.31, sigma 0.413",
+ "shop_reply_seconds": [
+  0.5,
+  3.0
+ ],
+ "parallel": 8,
+ "grace_seconds": 10,
+ "jobs": [
+  [
+   "stock-1224-135500-openai_agents-none-0",
+   "openai_agents",
+   "none",
+   null
+  ],
+  [
+   "stock-1224-135500-pydantic_ai-none-0",
+   "pydantic_ai",
+   "none",
+   null
+  ],
+  [
+   "stock-1224-135500-langgraph-none-0",
+   "langgraph",
+   "none",
+   null
+  ]
+ ],
+ "reads": [
+  {
+   "seconds": 2,
+   "unanswered": 0,
+   "tool_spans": 0,
+   "runs_missing_an_accepted_span": [
+    "stock-1224-135500-openai_agents-none-0",
+    "stock-1224-135500-pydantic_ai-none-0",
+    "stock-1224-135500-langgraph-none-0"
+   ]
+  },
+  {
+   "seconds": 132,
+   "unanswered": 0,
+   "tool_spans": 42,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 263,
+   "unanswered": 0,
+   "tool_spans": 42,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 389,
+   "unanswered": 0,
+   "tool_spans": 42,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 522,
+   "unanswered": 0,
+   "tool_spans": 42,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 658,
+   "unanswered": 0,
+   "tool_spans": 42,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 782,
+   "unanswered": 0,
+   "tool_spans": 42,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 908,
+   "unanswered": 0,
+   "tool_spans": 42,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 1035,
+   "unanswered": 0,
+   "tool_spans": 42,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 1163,
+   "unanswered": 0,
+   "tool_spans": 42,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 1292,
+   "unanswered": 0,
+   "tool_spans": 42,
+   "runs_missing_an_accepted_span": []
+  }
+ ],
+ "runs": [
+  {
+   "run": "stock-1224-135500-openai_agents-none-0",
+   "framework": "openai_agents",
+   "signal": "none",
+   "kill_after": null,
+   "stopped_at": null,
+   "seconds_from_signal_to_exit": null,
+   "exit": 0,
+   "ended_at": 1798116985.49549,
+   "actions": 14,
+   "tool_spans": 14,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 30,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 1,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-135500-pydantic_ai-none-0",
+   "framework": "pydantic_ai",
+   "signal": "none",
+   "kill_after": null,
+   "stopped_at": null,
+   "seconds_from_signal_to_exit": null,
+   "exit": 0,
+   "ended_at": 1798116994.4707413,
+   "actions": 14,
+   "tool_spans": 14,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 30,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-135500-langgraph-none-0",
+   "framework": "langgraph",
+   "signal": "none",
+   "kill_after": null,
+   "stopped_at": null,
+   "seconds_from_signal_to_exit": null,
+   "exit": 0,
+   "ended_at": 1798116987.7100518,
+   "actions": 14,
+   "tool_spans": 14,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 28,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 2,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  }
+ ]
+}

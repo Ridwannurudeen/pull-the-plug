@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pull the Plug</title>
+<style>
+  :root { --bg: #14121a; --panel: #1f1c28; --line: #332f40; --text: #ece9f4; --dim: #9c96ad; --red: #ff4d5e; --green: #3ecf8e; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; padding: 32px; }
+  main { max-width: 960px; margin: 0 auto; }
+  h1 { font-size: 28px; }
+  p { color: var(--dim); }
+  .bar { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
+  button { font: 600 15px system-ui, sans-serif; padding: 12px 20px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; }
+  button:disabled { opacity: .35; cursor: default; }
+  button#kill { background: var(--red); border-color: var(--red); color: #1a0609; margin-left: auto; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .stat, .feed { min-width: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .stat b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--dim); font-size: 13px; }
+  .feed { margin-top: 12px; }
+  ol { list-style: none; padding: 0; font: 14px/2 ui-monospace, Consolas, monospace; }
+  ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  ul b { display: block; font: 700 22px ui-monospace, Consolas, monospace; }
+  li.twice, ul li.wrong b { color: var(--red); font-weight: 700; }
+  pre { margin-top: 12px; color: var(--dim); font-size: 12px; white-space: pre-wrap; }
+</style>
+<main>
+  <h1>Pull the Plug</h1>
+  <p id="offline" hidden><b>Offline mode:</b> a scripted model, and a local stand-in for Sentry holding only what was sent before the kill. Reviving and finishing the job takes about a minute.</p>
+  <p>A coding agent is running a release's one-off data scripts on a live database. Wait until the first action appears under “What actually ran”, then pull the plug. It comes back knowing only what Sentry recorded.</p>
+  <div class="bar">
+    <button data-do="start">Run without the fix</button>
+    <button data-do="start-fixed">Run with the fix</button>
+    <button data-do="revive">Revive from Sentry</button>
+    <button data-do="kill" id="kill">Pull the plug</button>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="phase">idle</b><span id="run">no run yet</span></div>
+    <div class="stat"><b id="dead">–</b><span>since the plug was pulled</span></div>
+    <div class="stat"><b id="twice">0</b><span>actions done twice</span></div>
+  </div>
+  <div class="feed">
+    <p>The live database</p>
+    <ul id="database"></ul>
+  </div>
+  <div class="feed">
+    <p>What actually ran</p>
+    <ol id="effects"></ol>
+  </div>
+  <pre id="log"></pre>
+</main>
+<script>
+  const $ = id => document.getElementById(id);
+  const allowed = { start: ["idle", "done", "dead", "failed"], "start-fixed": ["idle", "done", "dead", "failed"], revive: ["dead"], kill: ["running", "reviving"] };
+
+  for (const button of document.querySelectorAll("button")) {
+    button.onclick = () => fetch("/" + button.dataset.do, { method: "POST", headers: { "X-Demo": "1" } }).then(refresh);
+  }
+
+  async function refresh() {
+    const state = await (await fetch("/state")).json();
+    for (const button of document.querySelectorAll("button")) {
+      button.disabled = !allowed[button.dataset.do].includes(state.phase);
+    }
+    $("offline").hidden = !state.offline;
+    $("phase").textContent = state.phase;
+    $("run").textContent = state.run ? `${state.run}, ${state.fix ? "with" : "without"} the fix` : "no run yet";
+    $("dead").textContent = state.deadFor == null ? "–" : `${Math.round(state.deadFor)} s`;
+    $("twice").textContent = state.duplicates;
+    $("twice").style.color = state.duplicates ? "var(--red)" : "var(--green)";
+    $("effects").replaceChildren(...state.effects.map(effect => {
+      const item = document.createElement("li");
+      item.textContent = `${effect.kind === "script" ? "Ran" : "Logged"} ${effect.name}${effect.again ? "  — AGAIN" : ""}`;
+      item.className = effect.again ? "twice" : "";
+      return item;
+    }));
+    $("database").replaceChildren(...Object.entries(state.database).map(([name, value]) => {
+      const item = document.createElement("li");
+      const figure = document.createElement("b");
+      figure.textContent = value;
+      // A figure is only judged once the agent has finished.
+      item.className = state.phase === "done" && value !== state.correct[name] ? "wrong" : "";
+      item.append(figure, name);
+      return item;
+    }));
+    $("log").textContent = state.log.join("\n");
+  }
+
+  refresh();
+  setInterval(refresh, 700);
+</script>
+</html>

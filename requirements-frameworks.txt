@@ -1,0 +1,10 @@
+-r requirements.txt
+openai-agents==0.29.0
+pydantic-ai-slim==2.84.0
+langgraph==1.3.6
+langchain-core==1.9.6
+openai==3.76.1
+certifi
+dbos==3.9.0
+dbos-openai-agents==0.3.0
+langgraph-checkpoint-sqlite==3.2.0

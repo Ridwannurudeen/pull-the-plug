@@ -1,0 +1,24 @@
+pydantic_ai after=2 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=2 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=2 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=4 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=4 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=4 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=6 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=6 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=6 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=8 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=8 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=8 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=10 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=10 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=10 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=12 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=12 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=12 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+openai_agents after=13 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+pydantic_ai after=13 died=137 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+langgraph after=13 died=1 revived=0 :: {'lamp price (cents)': 2790, 'lamp stock': 30, 'points': 200, 'credit': 500} repeated 0 missing 0 
+
+plug/guard.py sha256 ffefe3fa73df33e2
+langgraph after=13 did not reach its kill: Sentry did not confirm an intent, so the tool was not run and the agent stopped (Unsent, exit 1). Its one restart finished the job: exit 0, repeated 0, missing 0, database correct.

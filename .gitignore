@@ -1,0 +1,9 @@
+.env
+.deps/
+/runs/
+node_modules/
+*.pyc
+__pycache__/
+.deps-frameworks/
+.ruff_cache/
+.venv/

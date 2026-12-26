@@ -1,0 +1,3428 @@
+{
+ "written_at": 1798119889.3825774,
+ "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "python": "3.12.3",
+ "sentry_sdk": "3.1.0",
+ "model": "scripted",
+ "chat_seconds": "lognormal, median 2.31, sigma 0.413",
+ "shop_reply_seconds": [
+  0.5,
+  3.0
+ ],
+ "parallel": 8,
+ "grace_seconds": 10,
+ "network_rule": "clean = every probe during the run answered within 3.0 s; probe every 3 s; 20 fast probes in a row before the start",
+ "jobs": [
+  [
+   "stock-1224-144449-openai_agents-sigkill-0",
+   "openai_agents",
+   "SIGKILL",
+   40.1443064659782
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-0",
+   "pydantic_ai",
+   "SIGKILL",
+   40.1443064659782
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-0",
+   "langgraph",
+   "SIGKILL",
+   40.1443064659782
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-1",
+   "openai_agents",
+   "SIGKILL",
+   13.409105743382321
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-1",
+   "pydantic_ai",
+   "SIGKILL",
+   13.409105743382321
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-1",
+   "langgraph",
+   "SIGKILL",
+   13.409105743382321
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-2",
+   "openai_agents",
+   "SIGKILL",
+   47.11270462852647
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-2",
+   "pydantic_ai",
+   "SIGKILL",
+   47.11270462852647
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-2",
+   "langgraph",
+   "SIGKILL",
+   47.11270462852647
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-3",
+   "openai_agents",
+   "SIGKILL",
+   39.74460290110089
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-3",
+   "pydantic_ai",
+   "SIGKILL",
+   39.74460290110089
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-3",
+   "langgraph",
+   "SIGKILL",
+   39.74460290110089
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-4",
+   "openai_agents",
+   "SIGKILL",
+   52.26662215240767
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-4",
+   "pydantic_ai",
+   "SIGKILL",
+   52.26662215240767
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-4",
+   "langgraph",
+   "SIGKILL",
+   52.26662215240767
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-5",
+   "openai_agents",
+   "SIGKILL",
+   40.90991565590437
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-5",
+   "pydantic_ai",
+   "SIGKILL",
+   40.90991565590437
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-5",
+   "langgraph",
+   "SIGKILL",
+   40.90991565590437
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-6",
+   "openai_agents",
+   "SIGKILL",
+   37.841408009595256
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-6",
+   "pydantic_ai",
+   "SIGKILL",
+   37.841408009595256
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-6",
+   "langgraph",
+   "SIGKILL",
+   37.841408009595256
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-7",
+   "openai_agents",
+   "SIGKILL",
+   34.522246256578335
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-7",
+   "pydantic_ai",
+   "SIGKILL",
+   34.522246256578335
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-7",
+   "langgraph",
+   "SIGKILL",
+   34.522246256578335
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-8",
+   "openai_agents",
+   "SIGKILL",
+   35.78480320788757
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-8",
+   "pydantic_ai",
+   "SIGKILL",
+   35.78480320788757
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-8",
+   "langgraph",
+   "SIGKILL",
+   35.78480320788757
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-9",
+   "openai_agents",
+   "SIGKILL",
+   53.31562528692168
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-9",
+   "pydantic_ai",
+   "SIGKILL",
+   53.31562528692168
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-9",
+   "langgraph",
+   "SIGKILL",
+   53.31562528692168
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-10",
+   "openai_agents",
+   "SIGKILL",
+   10.523761644094392
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-10",
+   "pydantic_ai",
+   "SIGKILL",
+   10.523761644094392
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-10",
+   "langgraph",
+   "SIGKILL",
+   10.523761644094392
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-11",
+   "openai_agents",
+   "SIGKILL",
+   24.77068109099997
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-11",
+   "pydantic_ai",
+   "SIGKILL",
+   24.77068109099997
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-11",
+   "langgraph",
+   "SIGKILL",
+   24.77068109099997
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-12",
+   "openai_agents",
+   "SIGKILL",
+   17.447339945803044
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-12",
+   "pydantic_ai",
+   "SIGKILL",
+   17.447339945803044
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-12",
+   "langgraph",
+   "SIGKILL",
+   17.447339945803044
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-13",
+   "openai_agents",
+   "SIGKILL",
+   22.02435333931054
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-13",
+   "pydantic_ai",
+   "SIGKILL",
+   22.02435333931054
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-13",
+   "langgraph",
+   "SIGKILL",
+   22.02435333931054
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-14",
+   "openai_agents",
+   "SIGKILL",
+   14.394336784586958
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-14",
+   "pydantic_ai",
+   "SIGKILL",
+   14.394336784586958
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-14",
+   "langgraph",
+   "SIGKILL",
+   14.394336784586958
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-15",
+   "openai_agents",
+   "SIGKILL",
+   54.610891538031034
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-15",
+   "pydantic_ai",
+   "SIGKILL",
+   54.610891538031034
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-15",
+   "langgraph",
+   "SIGKILL",
+   54.610891538031034
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-16",
+   "openai_agents",
+   "SIGKILL",
+   45.225239852343044
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-16",
+   "pydantic_ai",
+   "SIGKILL",
+   45.225239852343044
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-16",
+   "langgraph",
+   "SIGKILL",
+   45.225239852343044
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-17",
+   "openai_agents",
+   "SIGKILL",
+   14.211415451624731
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-17",
+   "pydantic_ai",
+   "SIGKILL",
+   14.211415451624731
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-17",
+   "langgraph",
+   "SIGKILL",
+   14.211415451624731
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-18",
+   "openai_agents",
+   "SIGKILL",
+   42.20226327393284
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-18",
+   "pydantic_ai",
+   "SIGKILL",
+   42.20226327393284
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-18",
+   "langgraph",
+   "SIGKILL",
+   42.20226327393284
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigkill-19",
+   "openai_agents",
+   "SIGKILL",
+   53.95206304551902
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigkill-19",
+   "pydantic_ai",
+   "SIGKILL",
+   53.95206304551902
+  ],
+  [
+   "stock-1224-144449-langgraph-sigkill-19",
+   "langgraph",
+   "SIGKILL",
+   53.95206304551902
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigterm-20",
+   "openai_agents",
+   "SIGTERM",
+   40.55454766099243
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigterm-20",
+   "pydantic_ai",
+   "SIGTERM",
+   40.55454766099243
+  ],
+  [
+   "stock-1224-144449-langgraph-sigterm-20",
+   "langgraph",
+   "SIGTERM",
+   40.55454766099243
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigterm-21",
+   "openai_agents",
+   "SIGTERM",
+   26.1929760180343
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigterm-21",
+   "pydantic_ai",
+   "SIGTERM",
+   26.1929760180343
+  ],
+  [
+   "stock-1224-144449-langgraph-sigterm-21",
+   "langgraph",
+   "SIGTERM",
+   26.1929760180343
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigterm-22",
+   "openai_agents",
+   "SIGTERM",
+   31.78989213426974
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigterm-22",
+   "pydantic_ai",
+   "SIGTERM",
+   31.78989213426974
+  ],
+  [
+   "stock-1224-144449-langgraph-sigterm-22",
+   "langgraph",
+   "SIGTERM",
+   31.78989213426974
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigterm-23",
+   "openai_agents",
+   "SIGTERM",
+   21.685375665503955
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigterm-23",
+   "pydantic_ai",
+   "SIGTERM",
+   21.685375665503955
+  ],
+  [
+   "stock-1224-144449-langgraph-sigterm-23",
+   "langgraph",
+   "SIGTERM",
+   21.685375665503955
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigterm-24",
+   "openai_agents",
+   "SIGTERM",
+   19.04746123937793
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigterm-24",
+   "pydantic_ai",
+   "SIGTERM",
+   19.04746123937793
+  ],
+  [
+   "stock-1224-144449-langgraph-sigterm-24",
+   "langgraph",
+   "SIGTERM",
+   19.04746123937793
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigterm-25",
+   "openai_agents",
+   "SIGTERM",
+   36.51316739898856
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigterm-25",
+   "pydantic_ai",
+   "SIGTERM",
+   36.51316739898856
+  ],
+  [
+   "stock-1224-144449-langgraph-sigterm-25",
+   "langgraph",
+   "SIGTERM",
+   36.51316739898856
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigterm-26",
+   "openai_agents",
+   "SIGTERM",
+   28.947164985158345
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigterm-26",
+   "pydantic_ai",
+   "SIGTERM",
+   28.947164985158345
+  ],
+  [
+   "stock-1224-144449-langgraph-sigterm-26",
+   "langgraph",
+   "SIGTERM",
+   28.947164985158345
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigterm-27",
+   "openai_agents",
+   "SIGTERM",
+   28.83421542938549
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigterm-27",
+   "pydantic_ai",
+   "SIGTERM",
+   28.83421542938549
+  ],
+  [
+   "stock-1224-144449-langgraph-sigterm-27",
+   "langgraph",
+   "SIGTERM",
+   28.83421542938549
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigterm-28",
+   "openai_agents",
+   "SIGTERM",
+   40.56248139987564
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigterm-28",
+   "pydantic_ai",
+   "SIGTERM",
+   40.56248139987564
+  ],
+  [
+   "stock-1224-144449-langgraph-sigterm-28",
+   "langgraph",
+   "SIGTERM",
+   40.56248139987564
+  ],
+  [
+   "stock-1224-144449-openai_agents-sigterm-29",
+   "openai_agents",
+   "SIGTERM",
+   25.79684427120906
+  ],
+  [
+   "stock-1224-144449-pydantic_ai-sigterm-29",
+   "pydantic_ai",
+   "SIGTERM",
+   25.79684427120906
+  ],
+  [
+   "stock-1224-144449-langgraph-sigterm-29",
+   "langgraph",
+   "SIGTERM",
+   25.79684427120906
+  ]
+ ],
+ "probes": [
+  [
+   1798120522.754938,
+   1798120523.4393833,
+   0.6844452360001014
+  ],
+  [
+   1798120526.4396126,
+   1798120527.2147105,
+   0.7750981170001978
+  ],
+  [
+   1798120530.2177048,
+   1798120531.335095,
+   1.117389567999453
+  ],
+  [
+   1798120534.3352113,
+   1798120535.0461645,
+   0.7109534499995789
+  ],
+  [
+   1798120538.0463116,
+   1798120538.6612337,
+   0.6149212089994762
+  ],
+  [
+   1798120541.6613927,
+   1798120542.3939817,
+   0.7325901929998508
+  ],
+  [
+   1798120545.394148,
+   1798120546.231517,
+   0.8373684809994302
+  ],
+  [
+   1798120549.2316608,
+   1798120551.3414218,
+   1.067211837999821
+  ],
+  [
+   1798120554.3416328,
+   1798120555.3191562,
+   0.9775233129994376
+  ],
+  [
+   1798120558.3192933,
+   1798120559.8040786,
+   1.4847855230000278
+  ],
+  [
+   1798120562.804289,
+   1798120563.5741563,
+   0.7698672080005053
+  ],
+  [
+   1798120566.574227,
+   1798120567.9173691,
+   1.343141301000287
+  ],
+  [
+   1798120570.9175112,
+   1798120572.8407114,
+   1.923200242999883
+  ],
+  [
+   1798120575.8408523,
+   1798120576.6884992,
+   0.8476462070002526
+  ],
+  [
+   1798120579.6886644,
+   1798120580.5155015,
+   0.8268366390002484
+  ],
+  [
+   1798120584.150985,
+   1798120585.2415035,
+   1.0905188810002073
+  ],
+  [
+   1798120588.2416184,
+   1798120588.963288,
+   0.7216692890006016
+  ],
+  [
+   1798120591.9634297,
+   1798120593.0731351,
+   1.109705157999997
+  ],
+  [
+   1798120596.0732481,
+   1798120597.00864,
+   0.9353920699995797
+  ],
+  [
+   1798120600.0087588,
+   1798120600.71418,
+   0.7054222070000833
+  ],
+  [
+   1798120603.714339,
+   1798120604.3633788,
+   0.6490394620004736
+  ],
+  [
+   1798120607.3635561,
+   1798120608.339801,
+   0.9762450839998564
+  ],
+  [
+   1798120611.3399816,
+   1798120611.9883077,
+   0.6483259160004309
+  ],
+  [
+   1798120614.9884932,
+   1798120616.2156308,
+   1.2271368680003434
+  ],
+  [
+   1798120619.9762702,
+   1798120620.5587664,
+   0.5824957619997804
+  ],
+  [
+   1798120623.5588627,
+   1798120624.3059053,
+   0.7470429839995631
+  ],
+  [
+   1798120627.3060355,
+   1798120628.1252391,
+   0.8192027999994025
+  ],
+  [
+   1798120631.125385,
+   1798120632.0360894,
+   0.9107041069992192
+  ],
+  [
+   1798120635.0362391,
+   1798120636.1035788,
+   1.0673411529996883
+  ],
+  [
+   1798120639.103732,
+   1798120639.7820818,
+   0.6783502030002637
+  ],
+  [
+   1798120642.782166,
+   1798120644.2258487,
+   1.4436826129995097
+  ],
+  [
+   1798120647.2259727,
+   1798120648.2544453,
+   1.0284730810008114
+  ],
+  [
+   1798120651.917339,
+   1798120652.76732,
+   0.8499798009997903
+  ],
+  [
+   1798120655.7674246,
+   1798120657.3997614,
+   1.6323370330001126
+  ],
+  [
+   1798120660.3998759,
+   1798120661.3691099,
+   0.9692343960005019
+  ],
+  [
+   1798120664.3691773,
+   1798120665.1698563,
+   0.8006789589999244
+  ],
+  [
+   1798120668.1700158,
+   1798120668.8185537,
+   0.6485386120002659
+  ],
+  [
+   1798120671.8187156,
+   1798120672.468427,
+   0.6497111260005113
+  ],
+  [
+   1798120675.4686017,
+   1798120676.613438,
+   1.1448366869999518
+  ],
+  [
+   1798120679.613521,
+   1798120680.265684,
+   0.6521627570000419
+  ],
+  [
+   1798120684.2567842,
+   1798120685.4367368,
+   1.1799528790006661
+  ],
+  [
+   1798120688.4369142,
+   1798120689.5264351,
+   1.0895210400003634
+  ],
+  [
+   1798120692.526523,
+   1798120693.4546413,
+   0.9281190949996017
+  ],
+  [
+   1798120696.454783,
+   1798120697.955342,
+   1.5005592219995378
+  ],
+  [
+   1798120700.9554634,
+   1798120702.456816,
+   1.5013526310003726
+  ],
+  [
+   1798120705.4569502,
+   1798120706.7016351,
+   1.2446850069991342
+  ],
+  [
+   1798120709.7017512,
+   1798120710.315305,
+   0.6135532199996305
+  ],
+  [
+   1798120713.315438,
+   1798120714.9241555,
+   1.6087180969998371
+  ],
+  [
+   1798120718.901145,
+   1798120720.7340286,
+   1.8328835709999112
+  ],
+  [
+   1798120723.7341657,
+   1798120726.5855916,
+   2.851425890000428
+  ],
+  [
+   1798120729.5856721,
+   1798120730.325261,
+   0.7395886930007691
+  ],
+  [
+   1798120733.325409,
+   1798120734.1413302,
+   0.8159216329995616
+  ],
+  [
+   1798120737.1415076,
+   1798120738.841002,
+   1.699493486999927
+  ],
+  [
+   1798120741.8411307,
+   1798120743.2453508,
+   1.4042205840005408
+  ],
+  [
+   1798120746.245452,
+   1798120747.7024317,
+   1.4569800929994017
+  ],
+  [
+   1798120751.7415211,
+   1798120754.443024,
+   2.70150249299968
+  ],
+  [
+   1798120757.4431698,
+   1798120759.3882864,
+   1.9451162049999766
+  ],
+  [
+   1798120762.3884287,
+   1798120763.3587618,
+   0.9703325909995328
+  ],
+  [
+   1798120766.3589087,
+   1798120767.0835931,
+   0.724684783000157
+  ],
+  [
+   1798120770.0837696,
+   1798120770.7965126,
+   0.7127421229997708
+  ],
+  [
+   1798120773.7966218,
+   1798120774.5690117,
+   0.7723907740000868
+  ],
+  [
+   1798120777.5726223,
+   1798120778.8370304,
+   1.2644076869992205
+  ],
+  [
+   1798120781.8405707,
+   1798120782.4416256,
+   0.6010549439997703
+  ],
+  [
+   1798120786.2128708,
+   1798120787.2908876,
+   1.078016413000114
+  ],
+  [
+   1798120790.29099,
+   1798120791.4420462,
+   1.1510573539999314
+  ],
+  [
+   1798120794.4422257,
+   1798120795.1943152,
+   0.7520895359994029
+  ],
+  [
+   1798120798.1944249,
+   1798120800.0140224,
+   1.8195978520006975
+  ],
+  [
+   1798120803.014113,
+   1798120804.2133954,
+   1.1992824140006633
+  ],
+  [
+   1798120807.2135203,
+   1798120809.1271236,
+   1.9136028259999875
+  ],
+  [
+   1798120812.1272705,
+   1798120813.5422587,
+   1.4149880120003218
+  ],
+  [
+   1798120817.2945352,
+   1798120818.2962983,
+   1.0017634910000197
+  ],
+  [
+   1798120821.2964377,
+   1798120824.8452852,
+   3.5488474600006157
+  ],
+  [
+   1798120827.8454554,
+   1798120829.021801,
+   1.176346325999475
+  ],
+  [
+   1798120832.0218906,
+   1798120833.2258043,
+   1.2039140859997133
+  ],
+  [
+   1798120836.2258863,
+   1798120837.9336994,
+   1.707812863000072
+  ],
+  [
+   1798120840.9338539,
+   1798120841.9219325,
+   0.988078717999997
+  ],
+  [
+   1798120844.9220493,
+   1798120846.4881897,
+   1.5661401400002433
+  ],
+  [
+   1798120850.4865396,
+   1798120851.3379111,
+   0.8513715570006752
+  ],
+  [
+   1798120854.3380709,
+   1798120855.1875696,
+   0.8494985039997118
+  ],
+  [
+   1798120858.18774,
+   1798120859.0880089,
+   0.9002760789999229
+  ],
+  [
+   1798120862.0881677,
+   1798120863.1575778,
+   1.0694096430006539
+  ],
+  [
+   1798120866.1577287,
+   1798120868.090318,
+   1.9325890099999015
+  ],
+  [
+   1798120871.090473,
+   1798120872.8477104,
+   1.757238578000397
+  ],
+  [
+   1798120875.8478642,
+   1798120876.9494631,
+   1.1015985510002793
+  ],
+  [
+   1798120879.9501145,
+   1798120880.8445704,
+   0.8944559519995892
+  ],
+  [
+   1798120884.7918832,
+   1798120887.4029882,
+   2.611105500999656
+  ],
+  [
+   1798120890.4036767,
+   1798120891.1326082,
+   0.7289321870002823
+  ],
+  [
+   1798120894.1327617,
+   1798120894.944833,
+   0.8120709650002027
+  ],
+  [
+   1798120897.9449854,
+   1798120899.8732438,
+   1.9282586999997875
+  ],
+  [
+   1798120902.8733847,
+   1798120904.1462848,
+   1.272898217999682
+  ],
+  [
+   1798120907.146404,
+   1798120908.3894553,
+   1.2430512689988973
+  ],
+  [
+   1798120911.3896077,
+   1798120912.0148969,
+   0.6252894819990615
+  ],
+  [
+   1798120915.015029,
+   1798120915.9233541,
+   0.9083256060002896
+  ]
+ ],
+ "reads": [
+  {
+   "seconds": 54,
+   "unanswered": 0,
+   "tool_spans": 457,
+   "runs_missing_an_accepted_span": [
+    "stock-1224-144449-openai_agents-sigterm-25",
+    "stock-1224-144449-pydantic_ai-sigterm-25",
+    "stock-1224-144449-langgraph-sigterm-25",
+    "stock-1224-144449-openai_agents-sigterm-26",
+    "stock-1224-144449-pydantic_ai-sigterm-26",
+    "stock-1224-144449-langgraph-sigterm-26",
+    "stock-1224-144449-openai_agents-sigterm-27",
+    "stock-1224-144449-pydantic_ai-sigterm-27",
+    "stock-1224-144449-langgraph-sigterm-27",
+    "stock-1224-144449-openai_agents-sigterm-28",
+    "stock-1224-144449-pydantic_ai-sigterm-28",
+    "stock-1224-144449-langgraph-sigterm-28",
+    "stock-1224-144449-openai_agents-sigterm-29",
+    "stock-1224-144449-pydantic_ai-sigterm-29",
+    "stock-1224-144449-langgraph-sigterm-29"
+   ]
+  },
+  {
+   "seconds": 251,
+   "unanswered": 0,
+   "tool_spans": 538,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 425,
+   "unanswered": 0,
+   "tool_spans": 538,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 599,
+   "unanswered": 0,
+   "tool_spans": 538,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 776,
+   "unanswered": 0,
+   "tool_spans": 538,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 961,
+   "unanswered": 0,
+   "tool_spans": 538,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 1163,
+   "unanswered": 0,
+   "tool_spans": 538,
+   "runs_missing_an_accepted_span": []
+  },
+  {
+   "seconds": 1335,
+   "unanswered": 0,
+   "tool_spans": 538,
+   "runs_missing_an_accepted_span": []
+  }
+ ],
+ "runs": [
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-0",
+   "started_at": 1798120523.7981226,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 40.1443064659782,
+   "stopped_at": 40.148100053000235,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120563.9618094,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 9,
+   "tool_spans": 8,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 17,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-0",
+   "started_at": 1798120523.7986984,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 40.1443064659782,
+   "stopped_at": 40.146843556999556,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120563.9610758,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 7,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 14,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-0",
+   "started_at": 1798120523.7995052,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 40.1443064659782,
+   "stopped_at": 40.147805681000136,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -9,
+   "ended_at": 1798120563.9627068,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 7,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 14,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-1",
+   "started_at": 1798120522.7581391,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 13.409105743382321,
+   "stopped_at": 13.412308362999283,
+   "seconds_from_signal_to_exit": 0.007,
+   "exit": -9,
+   "ended_at": 1798120536.177856,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 3,
+   "tool_spans": 1,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 3,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-1",
+   "started_at": 1798120522.7588546,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 13.409105743382321,
+   "stopped_at": 13.414266175000193,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120536.1888225,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 2,
+   "tool_spans": 1,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 2,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-1",
+   "started_at": 1798120522.759788,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 13.409105743382321,
+   "stopped_at": 13.41311840599974,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120536.1887214,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 2,
+   "tool_spans": 1,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 3,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-2",
+   "started_at": 1798120523.8030558,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 47.11270462852647,
+   "stopped_at": 47.116767552000056,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120570.9353926,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 11,
+   "tool_spans": 9,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 19,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 2,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-2",
+   "started_at": 1798120523.804389,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 47.11270462852647,
+   "stopped_at": 47.1156682259998,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120570.9360247,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 10,
+   "tool_spans": 9,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 18,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-2",
+   "started_at": 1798120537.8558738,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 47.11270462852647,
+   "stopped_at": 47.11336868300077,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120584.98484,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 11,
+   "tool_spans": 11,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 22,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-3",
+   "started_at": 1798120537.2314987,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 39.74460290110089,
+   "stopped_at": 39.74608972700025,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -9,
+   "ended_at": 1798120577.0100498,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 9,
+   "tool_spans": 8,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 17,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-3",
+   "started_at": 1798120537.2316818,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 39.74460290110089,
+   "stopped_at": 39.745978021000155,
+   "seconds_from_signal_to_exit": 0.071,
+   "exit": -9,
+   "ended_at": 1798120577.0487142,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 10,
+   "tool_spans": 9,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 19,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-3",
+   "started_at": 1798120564.5965333,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 39.74460290110089,
+   "stopped_at": 39.74523421899994,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -9,
+   "ended_at": 1798120604.3572605,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 7,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 15,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-4",
+   "started_at": 1798120565.3577747,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 52.26662215240767,
+   "stopped_at": 52.26739497000017,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -9,
+   "ended_at": 1798120617.6570876,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 12,
+   "tool_spans": 11,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 23,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-4",
+   "started_at": 1798120565.3586113,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 52.26662215240767,
+   "stopped_at": 52.26726780700028,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -9,
+   "ended_at": 1798120617.6580243,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 13,
+   "tool_spans": 12,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 24,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-4",
+   "started_at": 1798120572.331401,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 52.26662215240767,
+   "stopped_at": 52.268042458999844,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120624.6152322,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 11,
+   "tool_spans": 11,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 22,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-5",
+   "started_at": 1798120571.5717692,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 40.90991565590437,
+   "stopped_at": 40.910822628999995,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120612.4983647,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 10,
+   "tool_spans": 9,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 18,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-5",
+   "started_at": 1798120578.4061396,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 40.90991565590437,
+   "stopped_at": 40.9122644830004,
+   "seconds_from_signal_to_exit": 0.026,
+   "exit": -9,
+   "ended_at": 1798120619.344412,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 7,
+   "tool_spans": 6,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 13,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-5",
+   "started_at": 1798120578.444703,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 40.90991565590437,
+   "stopped_at": 40.91078469100012,
+   "seconds_from_signal_to_exit": 0.064,
+   "exit": -9,
+   "ended_at": 1798120619.4194188,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 7,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 15,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-6",
+   "started_at": 1798120585.7454913,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 37.841408009595256,
+   "stopped_at": 37.84243118099948,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -9,
+   "ended_at": 1798120623.6204245,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 10,
+   "tool_spans": 9,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 19,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-6",
+   "started_at": 1798120605.1178975,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 37.841408009595256,
+   "stopped_at": 37.842485098,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120642.9760327,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 7,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 14,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-6",
+   "started_at": 1798120613.9217389,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 37.841408009595256,
+   "stopped_at": 37.842361521000385,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -9,
+   "ended_at": 1798120651.7960074,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 7,
+   "tool_spans": 6,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 12,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-7",
+   "started_at": 1798120618.320032,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 34.522246256578335,
+   "stopped_at": 34.52394667000044,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120652.8595464,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 5,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 10,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-7",
+   "started_at": 1798120618.321092,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 34.522246256578335,
+   "stopped_at": 34.52348866700049,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -9,
+   "ended_at": 1798120652.8762894,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 4,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 8,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-7",
+   "started_at": 1798120620.0072267,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 34.522246256578335,
+   "stopped_at": 34.53602301199953,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120654.5588052,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 6,
+   "tool_spans": 6,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 12,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-8",
+   "started_at": 1798120620.0822718,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 35.78480320788757,
+   "stopped_at": 35.78547967200029,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120655.8832774,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 7,
+   "tool_spans": 6,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 12,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-8",
+   "started_at": 1798120624.2833369,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 35.78480320788757,
+   "stopped_at": 35.786043297000106,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120660.0850184,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 6,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 13,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-8",
+   "started_at": 1798120625.2781262,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 35.78480320788757,
+   "stopped_at": 35.78582227700008,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -9,
+   "ended_at": 1798120661.079445,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 6,
+   "tool_spans": 5,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 10,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-9",
+   "started_at": 1798120644.6250134,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 53.31562528692168,
+   "stopped_at": 53.31655040900023,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120697.957201,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 13,
+   "tool_spans": 12,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 24,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-9",
+   "started_at": 1798120652.7823565,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 53.31562528692168,
+   "stopped_at": 53.316759712999556,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -9,
+   "ended_at": 1798120706.1145961,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 11,
+   "tool_spans": 11,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 22,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-9",
+   "started_at": 1798120653.8458478,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 53.31562528692168,
+   "stopped_at": 53.31671220899989,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120707.1781569,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 11,
+   "tool_spans": 10,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 21,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-10",
+   "started_at": 1798120652.876435,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 10.523761644094392,
+   "stopped_at": 10.524657147000653,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -9,
+   "ended_at": 1798120663.4165177,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 1,
+   "tool_spans": 0,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 0,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": []
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-10",
+   "started_at": 1798120654.5589795,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 10.523761644094392,
+   "stopped_at": 10.524694454000382,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -9,
+   "ended_at": 1798120665.115522,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 1,
+   "tool_spans": 1,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 2,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-10",
+   "started_at": 1798120655.8834226,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 10.523761644094392,
+   "stopped_at": 10.524434730999928,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120666.4233894,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 1,
+   "tool_spans": 0,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 0,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": []
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-11",
+   "started_at": 1798120661.0712533,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 24.77068109099997,
+   "stopped_at": 24.771743382999375,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120685.8587222,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 3,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 7,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-11",
+   "started_at": 1798120662.0656607,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 24.77068109099997,
+   "stopped_at": 24.771305637000296,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120686.8525,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 4,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 9,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-11",
+   "started_at": 1798120664.4027662,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 24.77068109099997,
+   "stopped_at": 24.771486044000085,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120689.1898365,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 3,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 7,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 2,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-12",
+   "started_at": 1798120665.115663,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 17.447339945803044,
+   "stopped_at": 17.448204247999456,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120682.5795293,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 2,
+   "tool_spans": 2,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 4,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-12",
+   "started_at": 1798120667.4096162,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 17.447339945803044,
+   "stopped_at": 17.448252213999695,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120684.8734202,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 3,
+   "tool_spans": 2,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 5,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-12",
+   "started_at": 1798120683.565775,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 17.447339945803044,
+   "stopped_at": 17.44811776700044,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120701.0294154,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 3,
+   "tool_spans": 3,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 6,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-13",
+   "started_at": 1798120684.8735247,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 22.02435333931054,
+   "stopped_at": 22.025014501999976,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120706.9141936,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 4,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 9,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-13",
+   "started_at": 1798120685.8588827,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 22.02435333931054,
+   "stopped_at": 22.025463922999734,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -9,
+   "ended_at": 1798120707.899822,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 4,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 8,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-13",
+   "started_at": 1798120686.8525946,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 22.02435333931054,
+   "stopped_at": 22.025109719000284,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120708.8932827,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 4,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 9,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-14",
+   "started_at": 1798120689.189954,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 14.394336784586958,
+   "stopped_at": 14.39555397299955,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120703.6012347,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 3,
+   "tool_spans": 2,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 4,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-14",
+   "started_at": 1798120697.9573195,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 14.394336784586958,
+   "stopped_at": 14.395249826000509,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120712.3682353,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 3,
+   "tool_spans": 1,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 3,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-14",
+   "started_at": 1798120701.0295336,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 14.394336784586958,
+   "stopped_at": 14.395112361999963,
+   "seconds_from_signal_to_exit": 0.007,
+   "exit": -9,
+   "ended_at": 1798120715.4320455,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 3,
+   "tool_spans": 1,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 2,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-15",
+   "started_at": 1798120705.6171227,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 54.610891538031034,
+   "stopped_at": 54.61147551399972,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -9,
+   "ended_at": 1798120760.244091,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 12,
+   "tool_spans": 11,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 23,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-15",
+   "started_at": 1798120708.1305158,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 54.610891538031034,
+   "stopped_at": 54.61254697499953,
+   "seconds_from_signal_to_exit": 0.031,
+   "exit": -9,
+   "ended_at": 1798120762.7744389,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 12,
+   "tool_spans": 12,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 24,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-15",
+   "started_at": 1798120708.9300954,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 54.610891538031034,
+   "stopped_at": 54.61166814199987,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120763.5572855,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 12,
+   "tool_spans": 11,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 22,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-16",
+   "started_at": 1798120709.1941547,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 45.225239852343044,
+   "stopped_at": 45.226892702999976,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -9,
+   "ended_at": 1798120754.4530296,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 10,
+   "tool_spans": 9,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 18,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-16",
+   "started_at": 1798120709.9157498,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 45.225239852343044,
+   "stopped_at": 45.22604257600051,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -9,
+   "ended_at": 1798120755.1737583,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 10,
+   "tool_spans": 9,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 19,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-16",
+   "started_at": 1798120710.909258,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 45.225239852343044,
+   "stopped_at": 45.226208209000106,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -9,
+   "ended_at": 1798120756.150969,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 10,
+   "tool_spans": 9,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 19,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-17",
+   "started_at": 1798120713.3452027,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 14.211415451624731,
+   "stopped_at": 14.21224285000062,
+   "seconds_from_signal_to_exit": 0.007,
+   "exit": -9,
+   "ended_at": 1798120727.5647156,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 3,
+   "tool_spans": 2,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 4,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-17",
+   "started_at": 1798120716.4090014,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 14.211415451624731,
+   "stopped_at": 14.212065368000367,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120730.6366,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 3,
+   "tool_spans": 1,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 3,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-17",
+   "started_at": 1798120727.5648088,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 14.211415451624731,
+   "stopped_at": 14.211922095000773,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -9,
+   "ended_at": 1798120741.7921476,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 3,
+   "tool_spans": 2,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 4,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-18",
+   "started_at": 1798120731.6756418,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 42.20226327393284,
+   "stopped_at": 42.202785919000235,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120773.8940518,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 10,
+   "tool_spans": 8,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 16,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-18",
+   "started_at": 1798120743.602289,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 42.20226327393284,
+   "stopped_at": 42.20286146499984,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120785.8207414,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 9,
+   "tool_spans": 9,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 18,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-18",
+   "started_at": 1798120755.2242832,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 42.20226327393284,
+   "stopped_at": 42.20323837399974,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120797.443151,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 9,
+   "tool_spans": 8,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 16,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigkill-19",
+   "started_at": 1798120755.9450457,
+   "framework": "openai_agents",
+   "signal": "SIGKILL",
+   "kill_after": 53.95206304551902,
+   "stopped_at": 53.95348696800011,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120809.9141972,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 12,
+   "tool_spans": 11,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 22,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigkill-19",
+   "started_at": 1798120756.9221783,
+   "framework": "pydantic_ai",
+   "signal": "SIGKILL",
+   "kill_after": 53.95206304551902,
+   "stopped_at": 53.95283438000024,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -9,
+   "ended_at": 1798120810.907138,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 14,
+   "tool_spans": 14,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 28,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigkill-19",
+   "started_at": 1798120761.0153131,
+   "framework": "langgraph",
+   "signal": "SIGKILL",
+   "kill_after": 53.95206304551902,
+   "stopped_at": 53.95282324999971,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -9,
+   "ended_at": 1798120814.9838688,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 12,
+   "tool_spans": 11,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 22,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigterm-20",
+   "started_at": 1798120763.545644,
+   "framework": "openai_agents",
+   "signal": "SIGTERM",
+   "kill_after": 40.55454766099243,
+   "stopped_at": 40.555341235000014,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120804.1164997,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 9,
+   "tool_spans": 7,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 15,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 2,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigterm-20",
+   "started_at": 1798120764.328488,
+   "framework": "pydantic_ai",
+   "signal": "SIGTERM",
+   "kill_after": 40.55454766099243,
+   "stopped_at": 40.555239020000045,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120804.8992987,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 7,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 15,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigterm-20",
+   "started_at": 1798120774.665327,
+   "framework": "langgraph",
+   "signal": "SIGTERM",
+   "kill_after": 40.55454766099243,
+   "stopped_at": 40.55539257200053,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -15,
+   "ended_at": 1798120815.2525165,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 9,
+   "tool_spans": 8,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 17,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigterm-21",
+   "started_at": 1798120785.8208787,
+   "framework": "openai_agents",
+   "signal": "SIGTERM",
+   "kill_after": 26.1929760180343,
+   "stopped_at": 26.193736266999622,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -15,
+   "ended_at": 1798120812.0463305,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 4,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 8,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigterm-21",
+   "started_at": 1798120798.1954257,
+   "framework": "pydantic_ai",
+   "signal": "SIGTERM",
+   "kill_after": 26.1929760180343,
+   "stopped_at": 26.193971136000073,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -15,
+   "ended_at": 1798120824.421562,
+   "network_clean": false,
+   "last_read_after_seconds": 1335,
+   "actions": 6,
+   "tool_spans": 6,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 12,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigterm-21",
+   "started_at": 1798120804.8687634,
+   "framework": "langgraph",
+   "signal": "SIGTERM",
+   "kill_after": 26.1929760180343,
+   "stopped_at": 26.193754376999095,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -15,
+   "ended_at": 1798120831.0778956,
+   "network_clean": false,
+   "last_read_after_seconds": 1335,
+   "actions": 7,
+   "tool_spans": 7,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 14,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigterm-22",
+   "started_at": 1798120805.6515331,
+   "framework": "openai_agents",
+   "signal": "SIGTERM",
+   "kill_after": 31.78989213426974,
+   "stopped_at": 31.790531902999646,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120837.4575982,
+   "network_clean": false,
+   "last_read_after_seconds": 1335,
+   "actions": 7,
+   "tool_spans": 6,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 13,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigterm-22",
+   "started_at": 1798120810.666548,
+   "framework": "pydantic_ai",
+   "signal": "SIGTERM",
+   "kill_after": 31.78989213426974,
+   "stopped_at": 31.794317372000478,
+   "seconds_from_signal_to_exit": 0.035,
+   "exit": -15,
+   "ended_at": 1798120842.4962204,
+   "network_clean": false,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 4,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 8,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigterm-22",
+   "started_at": 1798120811.6594882,
+   "framework": "langgraph",
+   "signal": "SIGTERM",
+   "kill_after": 31.78989213426974,
+   "stopped_at": 31.790858622000087,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120843.4659,
+   "network_clean": false,
+   "last_read_after_seconds": 1335,
+   "actions": 7,
+   "tool_spans": 7,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 14,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigterm-23",
+   "started_at": 1798120812.7986066,
+   "framework": "openai_agents",
+   "signal": "SIGTERM",
+   "kill_after": 21.685375665503955,
+   "stopped_at": 21.686275578999812,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120834.5004332,
+   "network_clean": false,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 4,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 9,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 1,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigterm-23",
+   "started_at": 1798120815.7361748,
+   "framework": "pydantic_ai",
+   "signal": "SIGTERM",
+   "kill_after": 21.685375665503955,
+   "stopped_at": 21.686225250999996,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120837.438082,
+   "network_clean": false,
+   "last_read_after_seconds": 1335,
+   "actions": 4,
+   "tool_spans": 3,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 6,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigterm-23",
+   "started_at": 1798120816.0048387,
+   "framework": "langgraph",
+   "signal": "SIGTERM",
+   "kill_after": 21.685375665503955,
+   "stopped_at": 21.686386530999698,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120837.7068326,
+   "network_clean": false,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 4,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 8,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigterm-24",
+   "started_at": 1798120824.421738,
+   "framework": "openai_agents",
+   "signal": "SIGTERM",
+   "kill_after": 19.04746123937793,
+   "stopped_at": 19.048588615999506,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120843.4858608,
+   "network_clean": false,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 2,
+   "missing": 3,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 5,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 2,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigterm-24",
+   "started_at": 1798120832.0762553,
+   "framework": "pydantic_ai",
+   "signal": "SIGTERM",
+   "kill_after": 19.04746123937793,
+   "stopped_at": 19.048139996999453,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120851.1399605,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 4,
+   "tool_spans": 3,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 6,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigterm-24",
+   "started_at": 1798120835.4987924,
+   "framework": "langgraph",
+   "signal": "SIGTERM",
+   "kill_after": 19.04746123937793,
+   "stopped_at": 19.048124857999937,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -15,
+   "ended_at": 1798120854.5624077,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 4,
+   "tool_spans": 3,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 7,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigterm-25",
+   "started_at": 1798120838.436526,
+   "framework": "openai_agents",
+   "signal": "SIGTERM",
+   "kill_after": 36.51316739898856,
+   "stopped_at": 36.514183980999405,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120874.9664364,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 7,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 15,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 1,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigterm-25",
+   "started_at": 1798120838.4559848,
+   "framework": "pydantic_ai",
+   "signal": "SIGTERM",
+   "kill_after": 36.51316739898856,
+   "stopped_at": 36.51408854100009,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120874.9857483,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 7,
+   "tool_spans": 6,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 13,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 1,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigterm-25",
+   "started_at": 1798120838.705187,
+   "framework": "langgraph",
+   "signal": "SIGTERM",
+   "kill_after": 36.51316739898856,
+   "stopped_at": 36.51388108899937,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120875.2347696,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 9,
+   "tool_spans": 7,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 15,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 2,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigterm-26",
+   "started_at": 1798120843.494619,
+   "framework": "openai_agents",
+   "signal": "SIGTERM",
+   "kill_after": 28.947164985158345,
+   "stopped_at": 28.948073610999927,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -15,
+   "ended_at": 1798120872.4746888,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 4,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 9,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigterm-26",
+   "started_at": 1798120844.4642801,
+   "framework": "pydantic_ai",
+   "signal": "SIGTERM",
+   "kill_after": 28.947164985158345,
+   "stopped_at": 28.948160081000424,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -15,
+   "ended_at": 1798120873.4447074,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 6,
+   "tool_spans": 4,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 9,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigterm-26",
+   "started_at": 1798120844.4842355,
+   "framework": "langgraph",
+   "signal": "SIGTERM",
+   "kill_after": 28.947164985158345,
+   "stopped_at": 28.947937038999953,
+   "seconds_from_signal_to_exit": 0.068,
+   "exit": -15,
+   "ended_at": 1798120873.500001,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 6,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 13,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigterm-27",
+   "started_at": 1798120851.1401117,
+   "framework": "openai_agents",
+   "signal": "SIGTERM",
+   "kill_after": 28.83421542938549,
+   "stopped_at": 28.835001723999994,
+   "seconds_from_signal_to_exit": 0.048,
+   "exit": -15,
+   "ended_at": 1798120880.0228536,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 6,
+   "tool_spans": 4,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 9,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigterm-27",
+   "started_at": 1798120855.509692,
+   "framework": "pydantic_ai",
+   "signal": "SIGTERM",
+   "kill_after": 28.83421542938549,
+   "stopped_at": 28.8350426220004,
+   "seconds_from_signal_to_exit": 0.032,
+   "exit": -15,
+   "ended_at": 1798120884.376934,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 6,
+   "tool_spans": 5,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 10,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigterm-27",
+   "started_at": 1798120873.4220068,
+   "framework": "langgraph",
+   "signal": "SIGTERM",
+   "kill_after": 28.83421542938549,
+   "stopped_at": 28.835332912000013,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120902.2728689,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 6,
+   "tool_spans": 5,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 10,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigterm-28",
+   "started_at": 1798120874.3919973,
+   "framework": "openai_agents",
+   "signal": "SIGTERM",
+   "kill_after": 40.56248139987564,
+   "stopped_at": 40.56343778599967,
+   "seconds_from_signal_to_exit": 0.015,
+   "exit": -15,
+   "ended_at": 1798120914.970902,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 7,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 15,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigterm-28",
+   "started_at": 1798120874.4473915,
+   "framework": "pydantic_ai",
+   "signal": "SIGTERM",
+   "kill_after": 40.56248139987564,
+   "stopped_at": 40.563763391000975,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120915.0267456,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 7,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 15,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigterm-28",
+   "started_at": 1798120876.7831988,
+   "framework": "langgraph",
+   "signal": "SIGTERM",
+   "kill_after": 40.56248139987564,
+   "stopped_at": 40.56328428100096,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120917.3621054,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 8,
+   "tool_spans": 7,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 15,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-openai_agents-sigterm-29",
+   "started_at": 1798120875.9330697,
+   "framework": "openai_agents",
+   "signal": "SIGTERM",
+   "kill_after": 25.79684427120906,
+   "stopped_at": 25.79795141300019,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120901.7466562,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 5,
+   "tool_spans": 5,
+   "missing": 0,
+   "extra_spans": 0,
+   "last_action_missing": false,
+   "spans_of_any_kind": 10,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 0,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-pydantic_ai-sigterm-29",
+   "started_at": 1798120876.1820824,
+   "framework": "pydantic_ai",
+   "signal": "SIGTERM",
+   "kill_after": 25.79684427120906,
+   "stopped_at": 25.797918620999553,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120901.99563,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 4,
+   "tool_spans": 3,
+   "missing": 1,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 7,
+   "actions_unanswered_at_kill": 0,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  },
+  {
+   "run": "stock-1224-144449-langgraph-sigterm-29",
+   "started_at": 1798120880.9702036,
+   "framework": "langgraph",
+   "signal": "SIGTERM",
+   "kill_after": 25.79684427120906,
+   "stopped_at": 25.79783641300037,
+   "seconds_from_signal_to_exit": 0.016,
+   "exit": -15,
+   "ended_at": 1798120906.783604,
+   "network_clean": true,
+   "last_read_after_seconds": 1335,
+   "actions": 6,
+   "tool_spans": 4,
+   "missing": 2,
+   "extra_spans": 0,
+   "last_action_missing": true,
+   "spans_of_any_kind": 8,
+   "actions_unanswered_at_kill": 1,
+   "actions_answered_but_never_sent": 1,
+   "sent_without_an_answer": 0,
+   "accepted_but_not_in_sentry": 0,
+   "statuses": [
+    200
+   ]
+  }
+ ]
+}
