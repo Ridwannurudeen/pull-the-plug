@@ -24,13 +24,20 @@ const deed = (kind) => (kind === "script" ? "ran" : "logged");
 const outcome = (side) => (side.correct ? (side.repeated ? "twice" : "fine") : "bad");
 const OUTCOMES = { bad: "wrong database", twice: "something done twice, database still right", fine: "nothing repeated" };
 
+// The first script turns dollars into cents. From then on the shop reads the number as cents.
+function changeText(name, from, to, first) {
+  if (name !== PRICE) return `${NAMES[name].toLowerCase()}: ${from} to ${to}`;
+  return first
+    ? `lamp price: ${dollars(from * 100)}, now stored as ${to.toLocaleString("en-US")} cents`
+    : `lamp price: ${dollars(from)} to ${dollars(to)}`;
+}
+
 function actionRow(action) {
   const what = el("span", "", action.kind === "script" ? "Ran " : "Logged ", code(file(action.path)));
   if (action.again) what.append(el("strong", "", " again"));
   for (const [name, from, to] of action.change) {
-    // The first script turns dollars into cents, so the stored numbers are shown as they are.
-    const label = name === PRICE ? "stored lamp price" : NAMES[name].toLowerCase();
-    what.append(el("span", "change", `${label}: ${from} to ${to}`));
+    const first = file(action.path) === "prices_to_cents.sql" && !action.again;
+    what.append(el("span", "change", changeText(name, from, to, first)));
   }
   return el("li", action.again ? "again" : "", el("time", "", action.clock), what);
 }
@@ -59,13 +66,13 @@ function traceSummary(side) {
   if (!side.before.length) return "The shop had not been touched, so there was nothing to lose.";
   if (!missing.length) return "It held the outcome of every action the shop had received.";
   if (missing[0].trace === "intent") {
-    return "It did not hold the outcome of the last action. It did hold the intent span sent just before it.";
+    return "It did not hold the outcome of the last action. It did hold the announcement sent just before it.";
   }
   if (!side.spans.length) return "The agent died before anything was sent. The shop had already been changed.";
   const count = missing.length === 1 ? "the last action" : `the last ${missing.length} actions`;
-  return missing[0].trace === "asked"
-    ? `It held the model’s request for ${file(missing[0].path)}, but not whether anything came of it.`
-    : `It held no sign of ${count}.`;
+  if (missing[0].trace !== "asked") return `It held no sign of ${count}.`;
+  const rest = missing.length > 1 ? ` It held no sign of the ${plural(missing.length - 1, "action")} after that.` : "";
+  return `It held the model’s request for ${file(missing[0].path)}, but not whether anything came of it.${rest}`;
 }
 
 function spanRow(row, from, length) {
@@ -77,7 +84,7 @@ function spanRow(row, from, length) {
   const name = el("span", "", code(row.name));
   if (row.note) name.append(el("small", "", row.note));
   const time = row.gone ? "" : row.seconds < 0.01 ? "<0.01 s" : `${row.seconds.toFixed(2)} s`;
-  return el("li", row.gone ? "gone" : row.op === "tool_intent" ? "intent" : "", name, track, el("span", "length", time));
+  return el("li", row.gone ? `gone${row.announced ? " announced" : ""}` : row.op === "tool_intent" ? "intent" : "", name, track, el("span", "length", time));
 }
 
 function spanList(side) {
@@ -85,8 +92,11 @@ function spanList(side) {
   for (const action of lost(side)) {
     rows.push({
       gone: true,
+      announced: action.trace === "intent",
       name: `execute_tool ${action.kind === "script" ? "run_script" : "add_changelog"}`,
-      note: `${file(action.path)}: the shop did this, Sentry did not have it`,
+      note: action.trace === "intent"
+        ? `${file(action.path)}: the shop did this, as announced above`
+        : `${file(action.path)}: the shop did this, Sentry did not have it`,
       start: action.start ?? 0,
       seconds: 0,
     });
@@ -117,18 +127,14 @@ function afterKill(side) {
     const script = code(file(asked.path));
     nodes.push(
       asked.landed
-        ? el("p", "asked-shop", "The recovery code asked the shop about intent ", code(asked.key), " for ", script, ". The shop had already done it, so it was not done again.")
-        : el("p", "asked-shop", "The recovery code asked the shop about intent ", code(asked.key), " for ", script, ". The shop had never received it, so it was done now under the same key."),
+        ? el("p", "asked-shop", "The replacement asked the shop about announcement ", code(asked.key), " for ", script, ". The shop had already done it, so it was not done again.")
+        : el("p", "asked-shop", "The replacement asked the shop about announcement ", code(asked.key), " for ", script, ". The shop had never received it, so it was done now under the same key."),
     );
   }
-  if (again.length) {
-    nodes.push(
-      el("p", "why", again[0].recovery
-        ? "The recovery code found a request with no answer in the trace, and ran it."
-        : "Nothing in the trace said this had been done, so the model asked for it."),
-      actionList(again),
-    );
-  }
+  const open = again.filter((action) => action.recovery);
+  const unseen = again.filter((action) => !action.recovery);
+  if (open.length) nodes.push(el("p", "why", "The replacement found a request with no answer in the trace, and ran it."), actionList(open));
+  if (unseen.length) nodes.push(el("p", "why", "Nothing in the trace said this had been done, so the model asked for it."), actionList(unseen));
   if (rest.length) {
     const label = again.length || asked?.key ? "Then did" : "Repeated nothing. Did";
     nodes.push(el("p", "", `${label} the ${plural(rest.length, "remaining action")} of the plan, once each.`));
@@ -166,7 +172,7 @@ function database(side) {
 
 const SIDES = [
   ["plain", "Ordinary tracing"],
-  ["intent", "With an intent span"],
+  ["intent", "Announcing first"],
 ];
 
 function question(kill, title, answer, ruled) {
@@ -193,14 +199,14 @@ function show(index) {
   $("next").disabled = index === kills.length - 1;
   $("now").textContent =
     `Killed at ${kill.seconds} s. Ordinary tracing: ${OUTCOMES[state]}. ` +
-    `With an intent span: ${OUTCOMES[outcome(kill.intent)]}.`;
+    `Announcing first: ${OUTCOMES[outcome(kill.intent)]}.`;
   $("pair").replaceChildren(
     ...SIDES.map(([key, name]) => el("h3", "version", name, el("span", "", `Run ${kill[key].run}, times in UTC`))),
     ...question(kill, (side) => `The shop’s database had received ${plural(side.actionsAtKill, "action")}`, beforeKill),
     cut(kill),
     ...question(kill, (side) => `Read ${wait(side.readAfter)} later, Sentry held ${plural(side.spans.length, "span")}`, held),
-    ...question(kill, "What the revival did", afterKill, true),
-    ...question(kill, "What it claimed", claimed, true),
+    ...question(kill, "What the replacement did", afterKill, true),
+    ...question(kill, "What it reported", claimed, true),
     ...question(kill, "What the shop holds now", database, true),
   );
 }
@@ -235,6 +241,10 @@ $("next-bad").addEventListener("click", () => {
 });
 $("picker").hidden = false;
 
-const linked = kills.findIndex((kill) => location.hash === `#kill-${kill.id}`);
+const fromLink = () => kills.findIndex((kill) => location.hash === `#kill-${kill.id}`);
+const linked = fromLink();
 show(linked >= 0 ? linked : kills.findIndex((kill) => kill.id === lead));
 if (linked >= 0) $("replay").scrollIntoView();
+window.addEventListener("hashchange", () => {
+  if (fromLink() >= 0) show(fromLink());
+});

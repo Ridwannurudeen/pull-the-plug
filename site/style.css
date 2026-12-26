@@ -26,15 +26,15 @@ code { font: 400 .84em/1.45 Plex, ui-monospace, monospace; overflow-wrap: anywhe
 /* The shelf: two price labels for the same lamp */
 .shelf { background: var(--label); padding: 1.5rem 0 3.5rem; }
 .shelf .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: 4rem; }
-.name { grid-column: 1 / -1; font-weight: 700; margin-bottom: 2.75rem; }
-h1 { grid-column: 1 / -1; font-size: clamp(2.25rem, 5.4vw, 4.5rem); font-weight: 750; line-height: 1; letter-spacing: -.03em; max-width: 19ch; margin-bottom: 2.5rem; }
+.name { grid-column: 1 / -1; font-weight: 700; margin-bottom: 1.75rem; }
+h1 { grid-column: 1 / -1; font-size: clamp(2.25rem, 5.4vw, 4.5rem); font-weight: 750; line-height: 1; letter-spacing: -.03em; max-width: 19ch; margin-bottom: 2rem; }
 .story { display: grid; gap: 1rem; align-content: start; max-width: 34rem; font-size: 1.125rem; }
 .go { display: inline-block; margin-top: .5rem; padding: .75rem 1.25rem; background: var(--ink); color: var(--paper); font-weight: 650; text-decoration: none; border-radius: 4px; transition: transform .15s ease-out; }
 .go:active { transform: scale(.98); }
 .tickets { display: grid; gap: 1rem; align-content: start; }
 .ticket { background: var(--paper); border-radius: 4px; padding: 1rem 1.5rem 1.25rem; }
 .ticket figcaption { font-weight: 650; }
-.price { font-size: clamp(3.25rem, 8.5vw, 6.5rem); font-weight: 800; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; margin: .25rem 0 .75rem; }
+.price { font-size: clamp(3.25rem, 7.5vw, 6rem); font-weight: 800; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; margin: .25rem 0 .75rem; }
 .wrong .price { color: var(--bad); }
 
 /* Choosing a kill */
@@ -108,6 +108,9 @@ button:disabled { color: var(--soft); border-color: var(--rule); cursor: default
 .spans .gone { color: var(--bad); outline: 1.5px dashed var(--bad); outline-offset: -1.5px; }
 .spans .gone small, .spans .gone .length { color: var(--bad); }
 .spans .gone .track i { background: none; border: 2px solid var(--bad); min-width: 8px; }
+.spans .announced, .spans .announced small { color: var(--soft); }
+.spans .announced { outline-color: var(--control); }
+.spans .announced .track i { border-color: var(--control); }
 
 details { margin-top: .5rem; }
 summary { cursor: pointer; font-weight: 600; min-height: 1.75rem; text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
@@ -132,6 +135,7 @@ blockquote::after { content: "”"; }
 .scroll .word { font-size: 1rem; font-weight: 400; }
 
 .limits { padding-bottom: 6rem; }
+.limits a { color: inherit; }
 .limits p, .limits ul { max-width: 68ch; }
 .limits ul { list-style: disc; padding-left: 1.2rem; display: grid; gap: .5rem; }
 .limits ul + h2 { margin-top: 3.5rem; }
@@ -141,7 +145,8 @@ blockquote::after { content: "”"; }
   .shelf .wrap { grid-template-columns: minmax(0, 1fr); }
   .name { margin-bottom: 1.75rem; }
   h1 { margin-bottom: 1.5rem; }
-  .tickets { margin-top: 2rem; }
+  .tickets { order: 1; margin-bottom: 1.75rem; }
+  .story { order: 2; }
   .pair { grid-template-columns: minmax(0, 1fr); }
   .version { display: none; }
   .which { display: block; font-weight: 400; font-size: .9375rem; color: var(--soft); }
@@ -150,7 +155,14 @@ blockquote::after { content: "”"; }
 }
 @media (max-width: 30rem) {
   .wrap { width: calc(100% - 2rem); }
-  .ticket { padding-inline: 1rem; }
+  .ticket { padding: .75rem 1rem 1rem; }
+  .tickets { gap: .75rem; }
+  h1 { font-size: 2rem; }
+  .name { margin-bottom: 1rem; }
+  .shelf { padding-top: 1rem; }
+  .price { font-size: 2.75rem; margin-bottom: .375rem; }
+  #earliest::before { content: "First: "; }
+  #latest::before { content: "Last: "; }
   .steps button { flex: 1 1 45%; }
   /* Rows of twelve, so each mark is wide enough to tap */
   .marks { display: grid; grid-template-columns: repeat(12, 1fr); height: auto; border: 0; row-gap: .25rem; }
