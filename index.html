@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pull the Plug: replay a killed agent</title>
+<meta name="description" content="39 recorded kills of an AI agent. See what Sentry held when it came back, what it did next and what it claimed.">
+<meta name="theme-color" content="#ffd21f">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="shelf">
+  <div class="wrap">
+    <p class="name">Pull the Plug</p>
+    <h1>The agent said every step “ran once each”. The lamp now costs $2,641.50.</h1>
+    <div class="story">
+      <p>An AI agent was running a shop’s release plan when it was killed, 9.3 seconds in. A new copy was rebuilt from what Sentry held, finished the job and reported success. It had run the price script twice. That script turns dollars into cents, so the second run multiplied the price by 100 again.</p>
+      <p>Another run was killed at the same second. It had first sent Sentry an <strong>intent span</strong>: a span sent before an action starts, whose ID the shop keeps with the action. After the crash the shop could answer “already done”, and the lamp stayed at $27.90.</p>
+      <p><a class="go" href="#replay">Replay the kill</a></p>
+    </div>
+    <div class="tickets">
+      <figure class="ticket wrong">
+        <figcaption>Lamp, with ordinary tracing</figcaption>
+        <p class="price">$2,641.50</p>
+        <p>Sentry held 5 spans. None said the price script had started.</p>
+      </figure>
+      <figure class="ticket">
+        <figcaption>Lamp, with an intent span</figcaption>
+        <p class="price">$27.90</p>
+        <p>Sentry held 6 spans. The last one was the intent to run the price script.</p>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="replay" aria-labelledby="replay-title">
+    <h2 id="replay-title">Pick when the plug is pulled</h2>
+    <p class="lead">Each mark is a recorded kill, in order of time. Both versions were killed after the same number of seconds, in separate runs.</p>
+    <noscript><p class="lead">The replay needs JavaScript. The totals below do not.</p></noscript>
+    <form class="picker" id="picker" hidden>
+      <fieldset>
+        <legend>Kill time, and how the run with ordinary tracing ended</legend>
+        <div class="marks" id="marks"></div>
+        <div class="ends"><span id="earliest"></span><span id="latest"></span></div>
+      </fieldset>
+      <ul class="key">
+        <li><i class="mark bad"></i>Wrong database</li>
+        <li><i class="mark twice"></i>Something done twice, database still right</li>
+        <li><i class="mark fine"></i>Nothing repeated</li>
+      </ul>
+      <div class="steps">
+        <button type="button" id="previous">Earlier kill</button>
+        <button type="button" id="next">Later kill</button>
+        <button type="button" id="next-bad">Next wrong database</button>
+      </div>
+    </form>
+    <p class="now" id="now" aria-live="polite"></p>
+    <div class="pair" id="pair"></div>
+  </section>
+
+  <section aria-labelledby="totals-title">
+    <h2 id="totals-title">Every hard kill, counted</h2>
+    <p class="lead">With ordinary tracing, 29 of 39 revived agents repeated something. In every one of those runs, the actions repeated were exactly the ones whose outcome Sentry did not hold. In 17 of the 29, the recovery code ran a request it found unanswered in the trace. In the others, the trace was missing even the request, and the model asked for the action again. Every final report still called the job done.</p>
+    <p class="lead">With the intent span, Sentry was missing the outcome of the last action in 24 of 39 runs. It held the intent each time, so the recovery could ask the shop whether the action had happened.</p>
+    <div class="scroll" tabindex="0" role="region" aria-labelledby="totals-title">
+      <table>
+        <thead><tr><th scope="col">What the agent recorded</th><th scope="col">Shop can spot a repeat</th><th scope="col">Killed</th><th scope="col">Repeated something</th><th scope="col">Wrong database</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Ordinary tracing</th><td class="word">No</td><td>39</td><td>29</td><td>17</td></tr>
+          <tr><th scope="row">Spans sent as soon as each tool returns</th><td class="word">No</td><td>39</td><td>6</td><td>5</td></tr>
+          <tr><th scope="row">Intent span sent before each action</th><td class="word">Yes</td><td>39</td><td>0</td><td>0</td></tr>
+          <tr><th scope="row">Intent span, and spans sent after each tool</th><td class="word">Yes</td><td>39</td><td>0</td><td>0</td></tr>
+          <tr><th scope="row">A local journal, no trace needed</th><td class="word">Yes</td><td>40</td><td>0</td><td>0</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="deploy-title">
+    <h2 id="deploy-title">When a deploy stops the agent</h2>
+    <p class="lead">A deploy asks first. In 60 more runs, 58 were still working when they got a stop signal (<code>SIGTERM</code>), with a hard kill to follow after ten seconds. A stop handler that exits lets the Sentry SDK send what has finished, and that prevents most of the damage.</p>
+    <div class="scroll" tabindex="0" role="region" aria-labelledby="deploy-title">
+      <table>
+        <thead><tr><th scope="col">What the agent did</th><th scope="col">Stopped</th><th scope="col">Repeated something</th><th scope="col">Wrong database</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Ordinary tracing</th><td>20</td><td>13</td><td>10</td></tr>
+          <tr><th scope="row">Ordinary tracing, and a stop handler that exits at once</th><td>19</td><td>5</td><td>2</td></tr>
+          <tr><th scope="row">Intent span, no stop handler</th><td>19</td><td>0</td><td>0</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead after">All 5 repeats with the stop handler came from stops after an action had reached the shop and before its reply came back. A handler that first finishes the current step could avoid those, if the step fits in the ten seconds. That was not measured. The sample is small: none in 19 only puts the true rate of repeats below 14.6% with 95% confidence.</p>
+  </section>
+
+  <section class="limits" aria-labelledby="limits-title">
+    <h2 id="limits-title">What this does not show</h2>
+    <ul>
+      <li>None in 39 hard kills is not never. It puts the true rate of repeats below 7.4% with 95% confidence.</li>
+      <li>The intent span does not prevent a repeat by itself. The shop has to keep the span’s ID as a key and answer “already done”. The revival also asked the shop for its newest key, and waited until Sentry showed that span. What the trace adds is a record of the key that outlives the agent’s machine.</li>
+      <li>A local journal did as well here. It is lost if the disk is.</li>
+      <li>The two sides are separate runs. At the same kill time, one agent may be a step ahead of the other.</li>
+      <li>“Not in Sentry” means not there when the revived agent read the trace. A span can still arrive later.</li>
+    </ul>
+    <h2>How the page was made</h2>
+    <p>Every figure comes from the recorded runs: the shop’s database, the agent’s event log, its last message, and the spans the revival read back from Sentry. The change made by each script is worked out by running the recorded scripts again in order, and the result has to match the recorded database.</p>
+    <p>Times of day are UTC. “Later” is counted from the last event the agent logged before it died. It includes a deliberate wait: the revival reads the trace only after about a minute with no new spans, or three minutes if there are none.</p>
+    <p>For the hard kills, 200 runs were started, 40 for each version. 39 of the 40 kill times are shown here. At the other one, these two runs had finished before the kill. Model: deepseek-v4.1-flash. Sentry SDK for Python 3.1.0.</p>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
