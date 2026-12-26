@@ -1,5 +1,13 @@
 # Pull the Plug
 
+**Kill an AI agent mid-task and its Sentry trace can stop one step early.** In 29 of 39 hard kills of my own agent, the trace was missing an action the agent had already taken; every replacement rebuilt from it repeated that action, and 17 left a wrong database. With Sentry's own integrations for the OpenAI Agents SDK, Pydantic AI and LangGraph, 49 of 60 killed runs left the same gap. One small span sent before each action: 0 of 39.
+
+![Killed runs that did an action twice, by version](post/figures/three-seconds.png)
+
+[Demo video](https://youtu.be/lApxKzgprpk) · [Replay 39 recorded kills](https://ridwannurudeen.github.io/pull-the-plug/) · [SDK bug filed with Sentry](https://github.com/getsentry/sentry-python/issues/8629)
+
+Check the numbers in a few seconds, no account: `python results/evidence-1224/check.py` and `python results/evidence-1224/stock-integrations/check.py`.
+
 A crash test for agent traces. Kill an agent at any moment, rebuild it from nothing but
 what its Sentry conversation holds, and see what it gets wrong.
 
