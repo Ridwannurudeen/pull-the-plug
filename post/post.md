@@ -1,5 +1,5 @@
 ---
-title: I killed my AI agent and revived it from its Sentry trace. One step was missing, and a $28 lamp now costs $2,642.
+title: I killed my AI agent and revived it from its Sentry trace. One step was missing, and a $24 lamp now costs $2,642.
 published: false
 tags: devchallenge, sentrychallenge, ai, python
 cover_image: https://raw.githubusercontent.com/Ridwannurudeen/pull-the-plug/main/post/figures/cover.png
@@ -224,6 +224,7 @@ With the fix, Milo's trace ends with the last announced action. The shop's recor
 
 - 0 of 39 puts the true rate below 7.4% with 95% confidence, not at zero.
 - No receipt from Sentry within 10 seconds, no action. That stopped one of my agent's 120 hard-kill runs with the fix, and one of the 21 framework runs.
+- To check that Sentry accepted a span, my code wraps two private methods of the Python SDK's transport, so an SDK update could break it. If those methods are missing, it runs no tool.
 - A replacement must wait for Sentry. After the first spans appear (lesson 3), my code waits until no new one has come for 60 seconds. The whole wait was a median 2.5 minutes and at most 3.5 in the 200 runs, and 12 to 18 minutes in three later ones (from my own logs, not published).
 - Without keys, or a way to ask the service, the trace only tells you where to look.
 - The decorator can stop and wait for a person, for example when a replacement makes a new call to a tool before repeating the announced ones. I replayed the mistakes real runs had made, with a scripted model, and no database ended wrong. But when the model named a file that doesn't exist, the decorator stopped in up to 13 of 14 kills.
