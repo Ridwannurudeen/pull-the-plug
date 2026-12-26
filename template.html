@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pull the Plug: replay a killed agent</title>
-<meta name="description" content="{{pairs}} recorded kills of an AI agent. See what Sentry held when it came back, what it did next and what it claimed.">
+<title>Pull the Plug: replay a killed AI agent</title>
+<meta name="description" content="{{pairs}} recorded kills of an AI agent. See what its trace in Sentry held, what its replacement did next and what it reported.">
+<meta property="og:title" content="The agent said every step “{{quote}}”. The lamp now costs {{wrong_price}}.">
+<meta property="og:description" content="Replay {{pairs}} recorded kills of an AI agent: what its trace missed, and what the replacement did about it.">
 <meta name="theme-color" content="#ffd21f">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
@@ -16,20 +18,21 @@
     <p class="name">Pull the Plug</p>
     <h1>The agent said every step “{{quote}}”. The lamp now costs {{wrong_price}}.</h1>
     <div class="story">
-      <p>An AI agent was running a shop’s release plan when it was killed, {{seconds}} seconds in. A new copy was rebuilt from what Sentry held, finished the job and reported success. It had run the price script twice. That script turns dollars into cents, so the second run multiplied the price by 100 again.</p>
-      <p>Another run was killed at the same second. It had first sent Sentry an <strong>intent span</strong>: a span sent before an action starts, whose ID the shop keeps with the action. After the crash the shop could answer “already done”, and the lamp stayed at {{right_price}}.</p>
-      <p><a class="go" href="#replay">Replay the kill</a></p>
+      <p>I killed an AI agent while it was updating my test shop. A replacement read what the agent had recorded in Sentry, a monitoring service, and finished the job. The record had missed one step: the price script had already run. So the script ran again. It turns dollars into cents, so the price was multiplied by another 100.</p>
+      <p><strong>The fix: say it before doing it.</strong> A second agent, killed at the same second, had first told Sentry what it was about to do. Its replacement found that announcement, asked the shop, learned that the work was done, and left it alone.</p>
+      <p>Something was done twice in <strong>{{plain_repeats}}&nbsp;of&nbsp;{{pairs}}</strong> killed runs with ordinary tracing, and in <strong>{{intent-only.repeated}}&nbsp;of&nbsp;{{intent-only.killed}}</strong> that announced first.</p>
+      <p><a class="go" href="#replay">Replay the kills</a></p>
     </div>
     <div class="tickets">
       <figure class="ticket wrong">
         <figcaption>Lamp, with ordinary tracing</figcaption>
         <p class="price">{{wrong_price}}</p>
-        <p>Sentry held {{plain_spans}} spans. None said the price script had started.</p>
+        <p>It should be {{right_price}}. Nothing in Sentry shows the script had run.</p>
       </figure>
       <figure class="ticket">
-        <figcaption>Lamp, with an intent span</figcaption>
+        <figcaption>Lamp, with the fix</figcaption>
         <p class="price">{{right_price}}</p>
-        <p>Sentry held {{intent_spans}} spans. The last one was the intent to run the price script.</p>
+        <p>Correct. Sentry’s last entry: about to run the price script.</p>
       </figure>
     </div>
   </div>
@@ -38,7 +41,7 @@
 <main class="wrap">
   <section id="replay" aria-labelledby="replay-title">
     <h2 id="replay-title">Pick when the plug is pulled</h2>
-    <p class="lead">Each mark is a recorded kill, in order of time. Both versions were killed after the same number of seconds, in separate runs.</p>
+    <p class="lead">Each mark is a recorded kill, in order of time. Both versions of the agent were killed after the same number of seconds, in separate runs.</p>
     <noscript><p class="lead">The replay needs JavaScript. The totals below do not.</p></noscript>
     <form class="picker" id="picker" hidden>
       <fieldset>
@@ -63,51 +66,78 @@
 
   <section aria-labelledby="totals-title">
     <h2 id="totals-title">Every hard kill, counted</h2>
-    <p class="lead">With ordinary tracing, {{plain_repeats}} of {{pairs}} revived agents repeated something. In every one of those runs, the actions repeated were exactly the ones whose outcome Sentry did not hold. In {{by_recovery}} of the {{plain_repeats}}, the recovery code ran a request it found unanswered in the trace. In the others, the trace was missing even the request, and the model asked for the action again. Every final report still called the job done.</p>
-    <p class="lead">With the intent span, Sentry was missing the outcome of the last action in {{saved}} of {{pairs}} runs. It held the intent each time, so the recovery could ask the shop whether the action had happened.</p>
+    <p class="lead">With ordinary tracing, {{plain_repeats}} of {{pairs}} replacements repeated something. In every one of those runs, the actions repeated were exactly the ones whose outcome Sentry did not hold. That is not a fault in Sentry: a span is recorded when its step ends and sent in batches about every five seconds, and these died with the agent.</p>
+    <p class="lead">In {{by_recovery}} of the {{plain_repeats}}, the replacement ran a request it found unanswered in the trace. In the others, even the request was missing, and the model asked for the action again. Every final report still called the job done, and none mentions the repeat.</p>
+    <p class="lead">With announcements, Sentry was missing the outcome of the last action in {{saved}} of {{pairs}} runs. It held the announcement each time, so the replacement could ask the shop whether the action had happened.</p>
     <div class="scroll" tabindex="0" role="region" aria-labelledby="totals-title">
       <table>
-        <thead><tr><th scope="col">What the agent recorded</th><th scope="col">Shop can spot a repeat</th><th scope="col">Killed</th><th scope="col">Repeated something</th><th scope="col">Wrong database</th></tr></thead>
+        <thead><tr><th scope="col">What the agent did</th><th scope="col">Shop can spot a repeat</th><th scope="col">Killed</th><th scope="col">Repeated something</th><th scope="col">Wrong database</th></tr></thead>
         <tbody>
           <tr><th scope="row">Ordinary tracing</th><td class="word">No</td><td>{{stock.killed}}</td><td>{{stock.repeated}}</td><td>{{stock.wrong}}</td></tr>
-          <tr><th scope="row">Spans sent as soon as each tool returns</th><td class="word">No</td><td>{{flush.killed}}</td><td>{{flush.repeated}}</td><td>{{flush.wrong}}</td></tr>
-          <tr><th scope="row">Intent span sent before each action</th><td class="word">Yes</td><td>{{intent-only.killed}}</td><td>{{intent-only.repeated}}</td><td>{{intent-only.wrong}}</td></tr>
-          <tr><th scope="row">Intent span, and spans sent after each tool</th><td class="word">Yes</td><td>{{full.killed}}</td><td>{{full.repeated}}</td><td>{{full.wrong}}</td></tr>
-          <tr><th scope="row">A local journal, no trace needed</th><td class="word">Yes</td><td>{{journal.killed}}</td><td>{{journal.repeated}}</td><td>{{journal.wrong}}</td></tr>
+          <tr><th scope="row">Sending after each tool</th><td class="word">No</td><td>{{flush.killed}}</td><td>{{flush.repeated}}</td><td>{{flush.wrong}}</td></tr>
+          <tr><th scope="row">Announcing first</th><td class="word">Yes</td><td>{{intent-only.killed}}</td><td>{{intent-only.repeated}}</td><td>{{intent-only.wrong}}</td></tr>
+          <tr><th scope="row">Announcing first, and sending after each tool</th><td class="word">Yes</td><td>{{full.killed}}</td><td>{{full.repeated}}</td><td>{{full.wrong}}</td></tr>
+          <tr><th scope="row">A local log file, no trace needed</th><td class="word">Yes</td><td>{{journal.killed}}</td><td>{{journal.repeated}}</td><td>{{journal.wrong}}</td></tr>
         </tbody>
       </table>
     </div>
   </section>
 
+  <section aria-labelledby="frameworks-title">
+    <h2 id="frameworks-title">It is not just my agent</h2>
+    <p class="lead">I killed agents built with three popular frameworks, using Sentry’s own integrations as they come. Of 60 hard kills, 49 left a trace missing at least one thing the agent had done to the shop. Sentry lost nothing it had accepted.</p>
+    <div class="scroll" tabindex="0" role="region" aria-labelledby="frameworks-title">
+      <table>
+        <thead><tr><th scope="col">Framework</th><th scope="col">Trace missed an action, after a hard kill</th><th scope="col">After a stop signal</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">OpenAI Agents SDK</th><td>18 of 20</td><td>9 of 10</td></tr>
+          <tr><th scope="row">Pydantic AI</th><td>15 of 20</td><td>9 of 10</td></tr>
+          <tr><th scope="row">LangGraph</th><td>16 of 20</td><td>8 of 10</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead after">Real Sentry, with a scripted model at the real one’s pace and no stop handler. No replacement ran, so this counts gaps in the trace, not repeats. A network fault spoiled a first, higher round, which is not counted.</p>
+  </section>
+
   <section aria-labelledby="deploy-title">
     <h2 id="deploy-title">When a deploy stops the agent</h2>
-    <p class="lead">A deploy asks first. In {{deploy_started}} more runs, {{deploy_stopped}} were still working when they got a stop signal (<code>SIGTERM</code>), with a hard kill to follow after ten seconds. A stop handler that exits lets the Sentry SDK send what has finished, and that prevents most of the damage.</p>
+    <p class="lead">A deploy asks first. In {{deploy_started}} more runs of my agent, {{deploy_stopped}} were still working when they got a stop signal (<code>SIGTERM</code>), with a hard kill to follow after ten seconds. A stop handler that exits lets the Sentry SDK send what has finished. That prevented most of the damage here.</p>
     <div class="scroll" tabindex="0" role="region" aria-labelledby="deploy-title">
       <table>
         <thead><tr><th scope="col">What the agent did</th><th scope="col">Stopped</th><th scope="col">Repeated something</th><th scope="col">Wrong database</th></tr></thead>
         <tbody>
           <tr><th scope="row">Ordinary tracing</th><td>{{deploy.stock.killed}}</td><td>{{deploy.stock.repeated}}</td><td>{{deploy.stock.wrong}}</td></tr>
           <tr><th scope="row">Ordinary tracing, and a stop handler that exits at once</th><td>{{deploy.stop-handler.killed}}</td><td>{{deploy.stop-handler.repeated}}</td><td>{{deploy.stop-handler.wrong}}</td></tr>
-          <tr><th scope="row">Intent span, no stop handler</th><td>{{deploy.intent-only.killed}}</td><td>{{deploy.intent-only.repeated}}</td><td>{{deploy.intent-only.wrong}}</td></tr>
+          <tr><th scope="row">Announcing first, no stop handler</th><td>{{deploy.intent-only.killed}}</td><td>{{deploy.intent-only.repeated}}</td><td>{{deploy.intent-only.wrong}}</td></tr>
         </tbody>
       </table>
     </div>
     <p class="lead after">All {{deploy.stop-handler.repeated}} repeats with the stop handler came from stops after an action had reached the shop and before its reply came back. A handler that first finishes the current step could avoid those, if the step fits in the ten seconds. That was not measured. The sample is small: none in {{deploy.intent-only.killed}} only puts the true rate of repeats below {{deploy_bound}}% with 95% confidence.</p>
   </section>
 
+  <section aria-labelledby="key-title">
+    <h2 id="key-title">What changed after these runs: the key</h2>
+    <p class="lead">To refuse a repeat, the shop needs a key for each action. In the runs replayed here, the key was the ID of the announcement in Sentry. That leaves a hole. Sentry accepted an announcement in about a quarter of a second, but a dead run’s record could be read only after 48 to 162 seconds. If a request from the dead agent were still on its way, the replacement might not see its announcement or know its key, would make a new one, and both requests would count. It did not happen in these runs, but a local test produces it.</p>
+    <p class="lead"><strong>So the key now comes from the job, not from the trace:</strong> the run, the tool, the file, and how many such calls came before. A replacement works out the same key without reading anything, and the shop does the action once. The announcement stays in the trace, as the witness of what was about to be done.</p>
+    <p class="lead">I killed the new version at all 40 kill times. It repeated nothing and left no wrong database. No request could land late in those runs, so they show only that the new key broke nothing. That it closes the hole is shown by local tests alone.</p>
+  </section>
+
   <section class="limits" aria-labelledby="limits-title">
     <h2 id="limits-title">What this does not show</h2>
     <ul>
       <li>None in {{intent-only.killed}} hard kills is not never. It puts the true rate of repeats below {{bound}}% with 95% confidence.</li>
-      <li>The intent span does not prevent a repeat by itself. The shop has to keep the span’s ID as a key and answer “already done”. The revival also asked the shop for its newest key, and waited until Sentry showed that span. What the trace adds is a record of the key that outlives the agent’s machine.</li>
-      <li>A local journal did as well here. It is lost if the disk is.</li>
+      <li>An announcement does not prevent a repeat by itself. The shop has to keep the action’s key and answer “already done”.</li>
+      <li>An announcement is not proof that the action happened. In two of the runs replayed here the agent died before the shop received the request, and the replacement did the action.</li>
+      <li>A local log file did as well here. It is lost if the disk is.</li>
       <li>The two sides are separate runs. At the same kill time, one agent may be a step ahead of the other.</li>
-      <li>“Not in Sentry” means not there when the revived agent read the trace. A span can still arrive later.</li>
+      <li>“Not in Sentry” means not there when the replacement read the trace. A span can still arrive later.</li>
     </ul>
     <h2>How the page was made</h2>
-    <p>Every figure comes from the recorded runs: the shop’s database, the agent’s event log, its last message, and the spans the revival read back from Sentry. The change made by each script is worked out by running the recorded scripts again in order, and the result has to match the recorded database.</p>
-    <p>Times of day are UTC. “Later” is counted from the last event the agent logged before it died. It includes a deliberate wait: the revival reads the trace only after about a minute with no new spans, or three minutes if there are none.</p>
+    <p>The shop is a test shop I built. Everything in the replay comes from runs recorded on 24 December 2026: the shop’s database, the agent’s event log, its last message, and the spans the replacement read back from Sentry. The change made by each script is worked out by running the recorded scripts again in order, and the result has to match the recorded database.</p>
+    <p>The lamp goes from $24.00 to $26.40 with a 10% rise, then to {{right_price}} with a flat fee of $1.50. In the headline run the fee came after the second multiplication, so {{wrong_price}} is $2,640.00 plus $1.50.</p>
+    <p>Times of day are UTC. “Later” is counted from the last event the agent logged before it died. It includes a deliberate wait: the replacement reads the trace only after about a minute with no new spans, or three minutes if there are none. With announcements it also waits until Sentry shows the last action the shop has a key for.</p>
     <p>For the hard kills, {{started}} runs were started, {{stock.started}} for each version. {{pairs}} of the {{kill_times}} kill times are shown here. At the other one, these two runs had finished before the kill. Model: {{model}}. Sentry SDK for Python {{sdk}}.</p>
+    <p>The code, the recordings and a script that checks the totals are in <a href="https://github.com/Ridwannurudeen/pull-the-plug">the repository</a>.</p>
   </section>
 </main>
 <script src="data.js"></script>

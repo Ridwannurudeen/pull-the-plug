@@ -31,6 +31,7 @@ LEAD = "094915-9"  # the kill the page opens on
 SIDES = {"plain": "stock", "intent": "intent-only"}
 STEPS = [(kind, path) for _, path in PLAN for kind in ("script", "changelog")]
 TOOL_OF = {"script": "run_script", "changelog": "add_changelog"}
+REPOSITORY = "https://github.com/Ridwannurudeen/pull-the-plug"  # the one link the page may hold
 PRIVATE = re.compile(
     r"sntry|ingest|bearer|https?://|[A-Za-z]:\\|/home/|/mnt/|/root/|[\w.+-]+@[\w-]+\.\w+",
     re.IGNORECASE,
@@ -327,7 +328,7 @@ def main():
         (SITE / "template.html").read_text(encoding="utf-8"),
     )
     for name, text in (("data.js", script), ("index.html", page)):
-        found = PRIVATE.search(text)
+        found = PRIVATE.search(text.replace(REPOSITORY, ""))
         check(not found, f"{name} holds something private: {found and found.group()}")
         (SITE / name).write_text(text, encoding="utf-8", newline="\n")
     print(f"{len(kills)} pairs, {len(script) // 1024} KB of data", arms, "deploys", deploy)
