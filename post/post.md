@@ -33,7 +33,7 @@ That replacement is my test, not a recovery method: I gave it only what Sentry h
 
 **The crash test** kills it, rebuilds the conversation from what Sentry holds, and lets a new process continue. A tool request with no result in the trace gets run. Then I compare the trace with the shop's own record.
 
-I used 40 random kill times on five versions of the agent: ordinary tracing, sending after each tool, announcing before each action, both together, and a local log file. 196 of those 200 runs were killed before they ended, as were 58 of 60 more with a deploy's stop signal.
+I used 40 random kill times on five versions of the agent: ordinary tracing, sending after each tool, announcing before each action, both together, and a local log file. 196 of those 200 runs were killed before they ended, as were 58 of 60 more with a deploy's stop signal. First runs: 22 December (`results/sweep-1222-165939.json`).
 
 **The shop** is mine too. It records every action, and never carries out the same key twice.
 
